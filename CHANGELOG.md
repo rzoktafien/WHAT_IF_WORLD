@@ -156,3 +156,9 @@
 - Integrated the 2026-11-05 Daily Intelligence source and claim provenance into the active development line.
 - Added a machine-readable Daily Intelligence report schema, freshness/provenance validator, and scheduled GitHub issue monitor. The monitor detects missing/stale/incomplete reports; it does not perform research or claim trend discovery.
 - Refreshed the 2026-11-17 connected-provider snapshot: Runway voice-library search returned 20 records on the first page with a continuation cursor; `whoami` still exposes no speech models, and no TTS render was run. Rechecked Canva folder/design/video-guide responses; no production video output was verified.
+
+## [Unreleased] — 2026-12-01 connected-provider recheck
+- Rechecked the connected Runway workspace on 2026-12-01: seven image models and `sam3` background removal are exposed; video, speech, music, sound-effect, video-tool, image-upscale, and mesh model lists are empty; mesh generation reports `feature_unavailable`. Listed video/speech/music/SFX task variants return upgrade requirements; no generation was attempted.
+- Runway saved workflows: zero. No workflow or media task was created or run.
+- Canva folder search returned no WHAT IF WORLD folder and design search returned one YouTube Channel Banner. The video-guide catalogue returned 14 guide definitions; guide metadata does not establish a successful video-generation job or editing adapter. No Canva video job was submitted.
+- Phase 2 remains PARTIAL, Phase 3 NOT STARTED, and Phase 4 DEFERRED. No production state transition, rights clearance, human approval, render, export, or publication is claimed.
