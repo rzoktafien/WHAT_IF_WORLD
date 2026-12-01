@@ -162,3 +162,28 @@ These are read-only observations from the currently connected Runway and Canva w
 - Canva design access does not establish a video-generation or deterministic editing/export adapter.
 - Phase 2 remains PARTIAL, Phase 3 remains NOT STARTED, and Phase 4 remains DEFERRED. No provider generation, editing, upload, rights clearance, or publication was performed.
 
+## 11. Connected-provider recheck (2026-12-01)
+
+**Check time:** 2026-12-01 08:27 WIB (Runway model availability timestamp: 2026-12-01T01:27:47.185Z). These are read-only observations from the currently connected workspaces. They do not authorize generation or establish a completed production output.
+
+### Runway MCP
+- Authentication succeeded; the connection is pinned to workspace `B4R4K4`; no other workspace is available through this connection.
+- The fresh `whoami` response exposes seven image models: `nano-banana-pro`, `nano-banana-2.1`, `nano-banana-2`, `nano-banana-2-lite`, `p-image-ideogram`, `gen-4`, and `gen-4-image-turbo`. Background removal exposes `sam3`.
+- Available video-generation, video-reference, video-edit, video-motion, video-extension, speech, music, sound-effect, video-tool, image-upscale, and mesh model lists are empty. Mesh generation reports `feature_unavailable`.
+- The response includes `modelUpgradeRequirements` for listed video, speech, music, and sound-effect operations with `upgradeTo: level_100`, plus an upgrade URL. These are gating signals, not evidence that those model variants are usable in this workspace; no generation or edit request was submitted.
+- `list_workflows` returned zero saved workflows. No workflow was created, changed, or run.
+- No image, video, speech, music, sound-effect, mesh, editing, or upload job was initiated. No provider output is claimed.
+
+### Canva connector
+- Folder search for `WHAT IF WORLD` returned no matching folder.
+- Design search returned one design, `WHAT IF WORLD — YouTube Channel Banner` (design ID `DAHZ-ecP__Y`, one page). This is a banner design, not a production video timeline.
+- The video-guide catalogue returned 14 guide definitions, including generic, product-demo, unboxing, cut-paper-theatre, ink-mischief, and other templates with Seedance/H3 Max engine labels. This confirms guide-catalogue access only. It does not confirm that a generation job can be accepted or completed.
+- The Canva `create_video` action is exposed by the connector, but it was not called: this audit has no production-generation authorization, no selected approved brief, and no confirmed required references. No job ID, rendered video, speech, music, edit, or export exists from this check.
+
+### Phase status and operational consequence
+- Phase 2 remains PARTIAL: no project-controlled object storage, immutable asset registry, media-ingest/probe, retention, or backup/recovery evidence was established.
+- Phase 3 remains NOT STARTED: neither Runway nor Canva has a tested and accepted end-to-end generation/TTS/editing adapter in this project. Canva guide-catalogue access is not adapter acceptance.
+- Phase 4 remains DEFERRED: Runway reports zero saved workflows; durable job state, idempotency, retry/recovery, provider events, and orchestration are not verified.
+- Google Flow remains a manual Human Producer handoff; no API or connector is assumed.
+- No rights clearance, canonical character approval, pilot acceptance, final edit approval, release approval, or publication was performed.
+- No provider generation, editing, upload, or publication was performed. This snapshot does not change the production state machine or authorize any state transition.
