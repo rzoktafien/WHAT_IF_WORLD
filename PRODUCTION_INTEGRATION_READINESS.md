@@ -1,8 +1,8 @@
 # WHAT IF WORLD — Production Integration Readiness
 
 **Document ID:** PIR-001  
-**Audit snapshot:** 2026-11-28  
-**Status:** PHASE 1 ENGINEERING BASELINE VERIFIED; GOOGLE FLOW REMAINS MANUAL; CONNECTED RUNWAY/CANVA CAPABILITIES ARE LIMITED (SEE SECTION 8)
+**Audit snapshot:** 2026-12-02  
+**Status:** PHASE 1 ENGINEERING BASELINE VERIFIED; GOOGLE FLOW REMAINS MANUAL; CONNECTED RUNWAY/CANVA CAPABILITIES ARE LIMITED (SEE SECTIONS 8–12)
 
 ## 1. Executive finding
 The repository implements a document-driven production blueprint: stage contracts, JSON Schemas, semantic validators, regression tests and GitHub Actions CI. Video generation is intentionally performed manually by the Human Producer in Google Flow after ChatGPT prepares copy-ready per-shot prompts. The repository does not implement a Google Flow API/connector, automatic generation submission, or output retrieval. TTS rendering, editing, platform analytics and publishing are also not claimed as automated.
@@ -187,3 +187,29 @@ These are read-only observations from the currently connected Runway and Canva w
 - Google Flow remains a manual Human Producer handoff; no API or connector is assumed.
 - No rights clearance, canonical character approval, pilot acceptance, final edit approval, release approval, or publication was performed.
 - No provider generation, editing, upload, or publication was performed. This snapshot does not change the production state machine or authorize any state transition.
+
+
+## 12. Connected-provider recheck (2026-12-02)
+
+**Check time:** 2026-12-02 08:30 WIB (Runway model availability timestamp: 2026-12-02T01:30:08.217Z). Read-only, workspace-scoped observations only.
+
+### Runway MCP
+- Authentication succeeded for the pinned workspace `B4R4K4`; the connection reports no alternate workspaces.
+- The fresh response exposes seven image models: `nano-banana-pro`, `nano-banana-2.1`, `nano-banana-2`, `nano-banana-2-lite`, `p-image-ideogram`, `gen-4`, and `gen-4-image-turbo`. Background removal exposes `sam3`.
+- Available video generation/reference/edit/motion/extension model lists are empty. Available speech, music, sound-effect, image-upscale, and listed video-tool model lists are also empty. `availableMeshModels` is empty and mesh generation reports `feature_unavailable`.
+- The response lists upgrade requirements for numerous video, video-edit, speech, music, and sound-effect task variants. This is a gating response, not proof that those variants are usable in this workspace; no plan tier or entitlement is inferred.
+- `list_workflows` returned zero saved workflows. No workflow or media task was created or run.
+
+### Canva connector
+- Folder search for `WHAT IF WORLD` returned no matching folder.
+- Design search returned one existing one-page banner design: `WHAT IF WORLD — YouTube Channel Banner` (`DAHZ-ecP__Y`). It is not a production video timeline.
+- The video production-guide catalogue returned 14 definitions with Seedance and H3 Max engine labels. This confirms guide-catalogue metadata access only. The connector exposes a `create_video` action, but no video job was submitted because this audit has no approved production brief or generation authorization.
+- No job ID, rendered video, TTS output, edit, export, or completed media asset was created or verified.
+
+### Phase status and operational consequence
+- Phase 2 remains PARTIAL: the repository has execution/asset record schemas, but no project-controlled object storage, immutable asset registry, media-ingest/probe service, retention policy, or backup/recovery evidence.
+- Phase 3 remains NOT STARTED: no end-to-end generation, TTS, or editing adapter has been tested and accepted. Runway image-model availability and Canva guide-catalogue access are not adapter acceptance evidence.
+- Phase 4 remains DEFERRED: no durable job state, idempotency, retry/recovery, provider event integration, or orchestration was verified.
+- Google Flow remains a manual Human Producer handoff; no API or connector is assumed.
+- No production state transition, idea selection, factual-risk exception, rights clearance, canonical character approval, pilot acceptance, batch generation, final edit approval, release approval, or publication was performed.
+- No provider generation, editing, upload, or publication is claimed.
