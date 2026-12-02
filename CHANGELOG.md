@@ -1,3 +1,9 @@
+## [Unreleased] — Connected-provider recheck (2026-12-02)
+- Rechecked the authenticated Runway workspace `B4R4K4`: seven image models and `sam3` background removal are exposed; available video-generation/reference/edit/motion/extension, speech, music, sound-effect, image-upscale, and listed video-tool model lists are empty; mesh generation reports `feature_unavailable`.
+- Runway lists upgrade requirements for video, video-edit, speech, music, and sound-effect task variants; no plan tier or entitlement is inferred. Saved workflows: zero. No provider task was run.
+- Canva folder search returned no WHAT IF WORLD folder; design search returned one one-page YouTube Channel Banner. The video-guide catalogue returned 14 definitions with Seedance/H3 Max engine labels. Catalogue access is not proof of a successful generation job; no `create_video` request was submitted.
+- Phase 2 remains PARTIAL, Phase 3 NOT STARTED, and Phase 4 DEFERRED. No media generation, editing, upload, rights clearance, approval transition, export, or publication was performed.
+
 ## [Unreleased] — Connected provider capability recheck (2026-11-28)
 - Rechecked Runway workspace `B4R4K4`: seven image models and `sam3` background removal are exposed; video, speech, music, sound-effect, listed video-tool, and mesh model lists are empty; mesh generation reports `feature_unavailable`.
 - Eleven v4 voice-library search returned 20 first-page records with a continuation cursor. This is catalog search only; `availableSpeechModels` is empty and no TTS job or audio output was run.
