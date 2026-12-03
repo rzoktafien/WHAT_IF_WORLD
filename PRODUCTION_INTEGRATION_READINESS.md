@@ -213,3 +213,27 @@ These are read-only observations from the currently connected Runway and Canva w
 - Google Flow remains a manual Human Producer handoff; no API or connector is assumed.
 - No production state transition, idea selection, factual-risk exception, rights clearance, canonical character approval, pilot acceptance, batch generation, final edit approval, release approval, or publication was performed.
 - No provider generation, editing, upload, or publication is claimed.
+
+## 13. Connected-provider recheck (2026-12-03)
+
+**Check time:** 2026-12-03 08:25 WIB (Runway model availability timestamp: 2026-12-03T01:25:29.117Z). Read-only checks against the currently connected workspaces only.
+
+### Runway MCP
+- Authentication succeeded for the pinned personal workspace `B4R4K4`; no alternate workspaces are available through this connection. Model availability is marked fresh and known.
+- Seven image models are exposed: `nano-banana-pro`, `nano-banana-2.1`, `nano-banana-2`, `nano-banana-2-lite`, `p-image-ideogram`, `gen-4`, and `gen-4-image-turbo`. Background removal exposes `sam3`.
+- Available video-generation/reference/edit/motion/extension, speech, music, sound-effect, image-upscale, listed video-tool, and mesh model lists are empty. Mesh generation reports `feature_unavailable`.
+- The response includes task-specific upgrade requirements for video, editing, speech, music, SFX, and upscale operations with `upgradeTo: level_100`. This is recorded as a gate response only; no plan entitlement or model availability is inferred.
+- The connected account reports 360 plan credits, zero purchased credits, and no unlimited flag. This is a point-in-time account response, not proof that gated media operations are enabled.
+- `list_workflows` returned zero saved workflows. No workflow or media task was created or run.
+
+### Canva connector
+- The live video-guide catalogue returned 65 guide definitions: 58 list Seedance, 16 list H3 Max, and 9 list both engines. This supersedes the previous 14-guide snapshot. Guide definitions and engine labels are planning metadata, not proof of generation-job acceptance, completion, or a usable project editing/export pipeline.
+- The connector exposes `create_video`, but it was not called. No approved brief, selected guide, supplied required references, or explicit generation authorization was present in this audit.
+- No generation job ID, rendered video, speech/music output, edit, export, or media asset was created or verified. No assumption is made about Canva plan entitlements or monthly AI limits.
+
+### Phase status and operational consequence
+- Phase 2 remains PARTIAL: no project-controlled object storage, immutable asset registry, media-ingest/probe service, retention policy, or backup/recovery evidence was established.
+- Phase 3 remains NOT STARTED: Runway exposes image models but no available video/speech/audio models in this workspace response. Canva guide-catalogue access and a listed connector action are not accepted end-to-end adapters; no generation was authorized or tested.
+- Phase 4 remains DEFERRED: Runway saved workflows remain zero; durable job state, idempotency, retry/recovery, provider events, and orchestration are not verified.
+- Google Flow remains a manual Human Producer handoff; no API or connector is assumed.
+- No idea selection, factual-risk exception, rights clearance, canonical character approval, pilot acceptance, batch generation, final edit approval, release approval, publication, or other production state transition was performed.
