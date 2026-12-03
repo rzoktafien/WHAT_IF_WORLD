@@ -1,3 +1,9 @@
+## [Unreleased] — Connected-provider recheck (2026-12-03)
+- Rechecked authenticated Runway workspace `B4R4K4` at 2026-12-03T01:25:29Z: seven image models and `sam3` background removal are exposed; available video, speech, music, SFX, listed video-tool, image-upscale, and mesh model lists are empty; mesh generation reports `feature_unavailable`.
+- Runway returned task-specific upgrade requirements for gated media operations and a point-in-time credit summary (360 plan credits, zero purchased, unlimited=false). No entitlement or gated capability is inferred; zero saved workflows; no media task was run.
+- Canva's live catalogue now returns 65 production-guide definitions (58 list Seedance, 16 list H3 Max, 9 list both). This supersedes the prior 14-guide count but remains catalogue metadata, not evidence of generation acceptance or completed output. No `create_video` request was submitted.
+- Phase 2 remains PARTIAL, Phase 3 NOT STARTED, Phase 4 DEFERRED. No media generation, editing, upload, rights clearance, production approval, export, or publication was performed.
+
 ## [Unreleased] — Connected-provider recheck (2026-12-02)
 - Rechecked the authenticated Runway workspace `B4R4K4`: seven image models and `sam3` background removal are exposed; available video-generation/reference/edit/motion/extension, speech, music, sound-effect, image-upscale, and listed video-tool model lists are empty; mesh generation reports `feature_unavailable`.
 - Runway lists upgrade requirements for video, video-edit, speech, music, and sound-effect task variants; no plan tier or entitlement is inferred. Saved workflows: zero. No provider task was run.
